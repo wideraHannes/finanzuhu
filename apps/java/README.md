@@ -1,12 +1,12 @@
 # Java app
 
-Finanzuhu implemented with Java 25, Spring Boot 4, Thymeleaf, responsive CSS,
+Finanzuhu implemented with Java 17, Spring Boot 4, Thymeleaf, responsive CSS,
 small browser JavaScript modules, and locally served Chart.js (via WebJars).
 It reads the same repository-level `data/` files as the TypeScript app.
 
 ## Run
 
-From the repository root (Java 25 required; Maven is downloaded by the wrapper):
+From the repository root (Java 17 required; Maven is downloaded by the wrapper):
 
 ```bash
 ./apps/java/mvnw -f apps/java/pom.xml spring-boot:run
